@@ -51,7 +51,7 @@
     "@radix-ui/react-slot": "^1.1.0",
     "@remix-run/cloudflare": "^2.10.2",
     "@remix-run/cloudflare-pages": "^2.10.2",
-    "@remix-run/react": "^2.10.2",
+    "@remix-run/react": "^2.17.1",
     "@uiw/codemirror-theme-vscode": "^4.23.0",
     "@unocss/reset": "^0.61.0",
     "@xterm/addon-fit": "^0.10.0",
